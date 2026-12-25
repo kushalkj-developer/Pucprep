@@ -1,0 +1,27 @@
+{
+  "name": "NOVA 12 — KSEEB Class 12 Exam Hub",
+  "short_name": "NOVA·12",
+  "description": "Futuristic exam prep hub for Karnataka State Board (KSEEB) Class 12 — Model Question Papers, PYQs, Focus Timer and Study Stats.",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#05070f",
+  "theme_color": "#05070f",
+  "categories": ["education", "productivity"],
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-maskable.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
